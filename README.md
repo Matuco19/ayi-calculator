@@ -51,7 +51,7 @@ This repository is created by [Matuco19](https://github.com/Matuco19). See more 
 
 ## Contributing
 
-Contributions are welcome! Please submit a Pull Request or open an Issue.
+Contributions are welcome! Please submit a Pull Request or open an Issue. See [CONTRIBUTING.md](./CONTRIBUTING.md) first.
 
 ## License
 

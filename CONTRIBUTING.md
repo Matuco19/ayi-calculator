@@ -14,7 +14,7 @@ Thank you for considering contributing to AYI Calculator! Here are some guidelin
 3. Navigate to the project directory.
 
     ```bash
-    cd rust-calculator
+    cd ayi-calculator
     ```
 
 ## Making Changes
@@ -30,7 +30,7 @@ Thank you for considering contributing to AYI Calculator! Here are some guidelin
 3. Test your changes.
 
     ```bash
-    cargo test
+    areyouidiot test (doesnt exist yet, ignore)
     ```
 
 4. Commit your changes with a descriptive commit message.
@@ -55,8 +55,8 @@ Thank you for considering contributing to AYI Calculator! Here are some guidelin
 
 ## Code Style
 
-- Follow Rust's official style guidelines.
-- Use `cargo fmt` to format your code before committing.
+- Follow AYI official style guidelines.
+- Use `areyouidiot fmt` to format your code before committing. (doesnt exist yet, ignore)
 
 ## Reporting Issues
 
