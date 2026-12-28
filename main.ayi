@@ -1,0 +1,69 @@
+fn:main()[
+    while[true][
+        input_str = input("Calculate ('quit' to exit): ")
+
+        if[input_str.lower() == "quit"][
+            break
+        ]
+        input_str = input_str.replace(" ", "")
+        numbers, operators = [], []
+        num = ""
+
+        for[c in input_str][
+            if[c.isDigit() or c == '.'][
+                num += c
+            ], elif[c == '%'][
+                if[num][
+                    value = float(num) / 100.0
+                    numbers.append(value)
+                    num = ""
+                ]
+            ], else[
+                if[num][
+                    numbers.append(float(num))
+                    num = ""
+                ]
+                operators.append(c)
+            ]
+        ]
+        if[num][
+            numbers.append(float(num))
+        ]
+        if[len(numbers) != len(operators) + 1][
+            print("Invalid input")
+            continue
+        ]
+        result = numbers[0]
+
+        for[i in range(len(operators))][
+            operator = operators[i]
+            num = numbers[i + 1]
+
+            match(operator)[
+                '+' = [
+                    result += num
+                    ],
+                '-' = [
+                    result -= num
+                    ],
+                '*' = [
+                    result *= num
+                    ],
+                '/' = [
+                    if[num == 0.0][
+                        print("Error: Zero division")
+                        break
+                    ]
+                    result /= num
+                ],
+                _ = [
+                    print("Invalid operator: ${operator}")
+                    break
+                ]
+            ]
+        ]
+        print("Result: ${result}")
+    ]
+]
+
+main()
